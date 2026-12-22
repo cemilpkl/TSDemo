@@ -146,28 +146,29 @@ console.log(city);
 //var and let - Re-assignment allowed
 //const - Re-assignment NOT allowed (Only constant allowed - cannot change the value)
 
-
+*/
 //Example 1: var allows re-assignment
 
+
+/*
 var fruit ="apple";
 fruit = "banana";
 
 console.log(fruit);
 
+*/
 
 
-
-
+/*
 //Example 2: let allows re-assignment
-
 let country ="US";
 country = "UK";
 
 console.log(country);
 
+*/
 
 //Example 3: const NOT allows re-assignment
-
 const bird ="dowe";
 bird = "eagle";
 
@@ -176,7 +177,7 @@ console.log(bird);
 
 
 
-
+/*
 // 5) Hositing 
 
 //Example 1 - var make undefined 
@@ -199,6 +200,5 @@ console.log(company);
 console.log(company); //error ==>Cannot access before initialization
 const company = "Fidelity";
 console.log(company);
-
 
 */

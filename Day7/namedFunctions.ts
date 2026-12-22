@@ -16,7 +16,9 @@ block of code here
 
 
 
+*/
 
+/*
 
 //Example 1: Named Function with no parameter no retrun type
 
@@ -31,8 +33,10 @@ console.log("Welcome to TS");
 
 display(); // calling the function
 
+*/
 
 
+/*
 //Example 2: Named function parameters and return value
 
 function calculate(x:number, y:number):number
@@ -44,9 +48,13 @@ return(x+y);
 //console.log(calculate(2,2));
 
 
+
 //Option 2 to print
-let finalNumber:number=calculate(2, 2);
-console.log(finalNumber);
+//let finalNumber:number=calculate(2, 2);
+//calculate(2, 2);
+console.log(calculate(2, 2));
+
+*/
 
 
 
@@ -66,7 +74,7 @@ for(i=0; i<myVariableName.length; i++){
 }
 
 
-    console.log("Sum of numbers: ", myVariableName);
+    console.log("Sum of numbers: " + sum);
 
 
 }
@@ -75,9 +83,13 @@ for(i=0; i<myVariableName.length; i++){
 calculate(2, 4, 5);
 calculate(122, 400, 5);
 calculate(1200, 400, -5, 1000000);
+calculate(1,2);
+calculate(1,2,3,4,5,6,7,8,9,10);
 
 
 
+
+/*
 
 //Named functions with Rest parameters - multiple types
 
@@ -112,7 +124,7 @@ myFunction(5401, "Kamil");
 
 */
 
-
+/*
 function myFunction(price:number, percentage:number=.50){
 
     let discount =price*percentage;
@@ -125,3 +137,4 @@ myFunction(1000);
 
 
 
+*/

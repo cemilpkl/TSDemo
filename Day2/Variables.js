@@ -123,8 +123,15 @@ number = 200;
 
 console.log(number);
 
-*/
+
 //Example 3: const not allow to redeclaration
 var number = 100;
 number = 200;
+console.log(number);
+
+
+
+var number =100;
+number = 200;
+
 console.log(number);

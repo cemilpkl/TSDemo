@@ -1,8 +1,6 @@
 //JS is dynamically Typed Programming Language
 
 
-/*
-
 let age = 30;
 console.log(typeof(age));// age is a number
 
@@ -13,7 +11,7 @@ console.log(typeof(age)); //age is a string
 console.log(age);
 
 
-*/
+
 
 
 
