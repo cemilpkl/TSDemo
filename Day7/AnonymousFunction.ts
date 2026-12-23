@@ -20,7 +20,9 @@ let variable: function(parameters)
 variable(); calling the function
 
 
+*/
 
+/*
 
 //Example 1 Anonymous Function
 
@@ -32,18 +34,24 @@ let message = function():string
 }
 
 console.log(message());
+//message();
 
 */
 
-//Example 1 Anonymous Function with parameters
 
-let introduction = function(name:string, title:string):string
+
+
+//Example 2 Anonymous Function with parameters
+
+let introduction = function(a:number, b:number):number
 
 {
-   return "My name is " + name + ", I am " + title;
+   return (a*b);
 
 
 }
 
-console.log(introduction("Muhittin Topalak", "doctor"));
+console.log("My final number is : "+ introduction(2,5));
+
+
 

@@ -56,9 +56,9 @@ console.log(calculate(2, 2));
 
 */
 
+/*
 
-
-//Example 3 : Named function with Rest parameters
+//Example 3 : Named function with Rest parameters - the same type
 //Rest parameter don't restrict the number of values that you can pass to a function
 
 
@@ -87,11 +87,11 @@ calculate(1,2);
 calculate(1,2,3,4,5,6,7,8,9,10);
 
 
-
+*/
 
 /*
 
-//Named functions with Rest parameters - multiple types
+//Example 4: Named functions with Rest parameters - multiple types parameters
 
 function myFunction(...myParameters:(number | string)[]):number
 {
@@ -101,40 +101,54 @@ function myFunction(...myParameters:(number | string)[]):number
 }
 
 console.log(myFunction(2, "James", 007, "Dallas"));
+console.log(myFunction(273, "George", 01));
+
+*/
 
 
-
-
-
-//Named function with optional parameters
+/*
+//Example 5 :Named function with optional parameters
 //We use question mark to make it optional parameter
 
 function myFunction(id:number, name:string, address?:string){
 
     console.log("ID ", id);
     console.log("Name ", name);
-    console.log("Address: ",address );
+
+if(address!==undefined){
+
+    console.log("Address: "+ address);
+
+}
+  
 
 }
 
-myFunction(5401, "Kamil", "Dallas");
+//myFunction(5401, "Kamil", "Dallas");
 
 myFunction(5401, "Kamil");
 
 
 */
 
+
+
 /*
-function myFunction(price:number, percentage:number=.50){
+
+//Example 6: Named function with Default Parameter
+
+function myFunction(price:number, percentage:number=0.625){
 
     let discount =price*percentage;
     console.log("Discount ", discount);
 
 }
 
-myFunction(20000, 0.03);
-myFunction(1000);
+myFunction(250000, 0.03);
+myFunction(10000);
 
 
 
 */
+
+
